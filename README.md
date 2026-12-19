@@ -80,13 +80,13 @@ Only one LED colour is active at any time.
 
 The three sub-circuits (FSR divider, OLED, RGB LED) drawn separately, with the LED logic noted at the bottom.
 
-![Circuit schematic: FSR voltage divider, SSD1306 OLED and common-anode RGB LED](images/circuit-schematic.png)
+![Circuit schematic: FSR voltage divider, SSD1306 OLED and common-anode RGB LED](Rescue-Sense-Intelligent-CPR-Assist-Gloves/circuit-schematic.png)
 
 ### Pictorial wiring (ESP32-S3-DevKitC-1 example)
 
 The same circuit drawn on an ESP32-S3 DevKitC-1 so you can follow it on a breadboard.
 
-![Pictorial wiring of the FSR, OLED and RGB LED on an ESP32-S3 DevKitC-1](images/wiring-pictorial.png)
+![Pictorial wiring of the FSR, OLED and RGB LED on an ESP32-S3 DevKitC-1](Rescue-Sense-Intelligent-CPR-Assist-Gloves//wiring-pictorial.png)
 
 Two things to note when comparing the diagrams with the rest of this README:
 
