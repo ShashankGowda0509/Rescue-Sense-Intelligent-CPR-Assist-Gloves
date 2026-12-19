@@ -234,19 +234,6 @@ Take several readings per row and use the spread, not a single number. Leave mar
 * Serial baud: 115200
 * If the Serial Monitor stays blank on boards using native USB, enable *USB CDC On Boot*
 
-**Folder layout** (Arduino requires the folder to match the sketch name):
-
-```
-cpr_force_monitor/
-├── cpr_force_monitor.ino
-├── README.md
-└── images/
-    ├── circuit-schematic.png
-    └── wiring-pictorial.png
-```
-
-Open the `.ino`, select the board and port, then upload.
-
 ## Serial output format
 
 CSV, one line every 200 ms, ready to paste into a spreadsheet or plot with the Arduino Serial Plotter:
@@ -307,7 +294,3 @@ All defined near the top of the sketch.
 * Hysteresis between thresholds to prevent boundary chatter.
 * Optional buzzer or haptic feedback.
 * On-device calibration mode with a stored threshold in non-volatile memory.
-
-## License
-
-Add the licence of your choice (MIT is a common default for hobby and educational hardware projects).
