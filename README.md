@@ -76,7 +76,24 @@ Only one LED colour is active at any time.
 | FSR supply | 3.3 V | FSR terminal A |
 | Pull-down | GND | Other end of the 10 kΩ resistor |
 
-### Schematic (ASCII)
+### Circuit schematic
+
+The three sub-circuits (FSR divider, OLED, RGB LED) drawn separately, with the LED logic noted at the bottom.
+
+![Circuit schematic: FSR voltage divider, SSD1306 OLED and common-anode RGB LED](images/circuit-schematic.png)
+
+### Pictorial wiring (ESP32-S3-DevKitC-1 example)
+
+The same circuit drawn on an ESP32-S3 DevKitC-1 so you can follow it on a breadboard.
+
+![Pictorial wiring of the FSR, OLED and RGB LED on an ESP32-S3 DevKitC-1](images/wiring-pictorial.png)
+
+Two things to note when comparing the diagrams with the rest of this README:
+
+* **FSR pin.** The schematic uses IO46, as in the original spec. The pictorial diagram shows the FSR sense node on **GPIO4**, because GPIO46 has no ADC on the ESP32-S3. The firmware defaults to `PIN_FSR 46`; if you wire it as in the pictorial diagram, change it to `PIN_FSR 4`. Confirm which pin your Strike FI board actually exposes as an ADC input.
+* **LED resistors.** The pictorial diagram shows 220 Ω on each channel as an example. Blue and green LEDs may look dim at 3.3 V, so see [LED resistor values](#led-resistor-values) for lower starting values.
+
+### Schematic (ASCII quick reference)
 
 ```
             3.3V
@@ -222,7 +239,10 @@ Take several readings per row and use the spread, not a single number. Leave mar
 ```
 cpr_force_monitor/
 ├── cpr_force_monitor.ino
-└── README.md
+├── README.md
+└── images/
+    ├── circuit-schematic.png
+    └── wiring-pictorial.png
 ```
 
 Open the `.ino`, select the board and port, then upload.
